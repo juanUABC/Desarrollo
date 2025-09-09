@@ -27,5 +27,5 @@ public class DelegateUsuario {
     public void saveUsario(Usuario usuario){
         ServiceLocator.getInstanceUsuarioDAO().save(usuario);
     }
-
+//popopopo
 }
